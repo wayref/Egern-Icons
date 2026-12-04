@@ -1,0 +1,1682 @@
+{
+  "name": "Egern Icons",
+  "description": "QT的自用图标",
+  "icons": [
+    {
+      "name": "Available",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Available.png"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Cloudflare.png"
+    },
+    {
+      "name": "Clubhouse",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Clubhouse.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Egern.png"
+    },
+    {
+      "name": "Fallback",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Fallback.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Final.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Gemini.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Global.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Netflix.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OneDrive.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QuantumultX.png"
+    },
+    {
+      "name": "Roundrobin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Roundrobin.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SSID.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Shadowrocket.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Stash.png"
+    },
+    {
+      "name": "Static",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Static.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Surge.png"
+    },
+    {
+      "name": "Telegram-Classic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Telegram-Classic.png"
+    },
+    {
+      "name": "WeTV",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WeTV.png"
+    },
+    {
+      "name": "1.1.1.1",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/1.1.1.1.png"
+    },
+    {
+      "name": "123",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/123.png"
+    },
+    {
+      "name": "12306",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/12306.png"
+    },
+    {
+      "name": "1919",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/1919.png"
+    },
+    {
+      "name": "1Password",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/1Password.png"
+    },
+    {
+      "name": "2bulu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/2bulu.png"
+    },
+    {
+      "name": "360SmartCamera",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/360SmartCamera.png"
+    },
+    {
+      "name": "360智慧生活",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SafetyHome.png"
+    },
+    {
+      "name": "51Job",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/51Job.png"
+    },
+    {
+      "name": "555DY",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/555DY.png"
+    },
+    {
+      "name": "Adobe Creative Cloud",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Adobe_Creative_Cloud.png"
+    },
+    {
+      "name": "Agenda",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Agenda.png"
+    },
+    {
+      "name": "AliPay",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AliPay.png"
+    },
+    {
+      "name": "Amap",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Amap.png"
+    },
+    {
+      "name": "AnyVideoBox",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AnyVideoBox.png"
+    },
+    {
+      "name": "AppRaven",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AppRaven.png"
+    },
+    {
+      "name": "AppleArcade",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AppleArcade.png"
+    },
+    {
+      "name": "ApplePodcasts",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ApplePodcasts.png"
+    },
+    {
+      "name": "AppleTV",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AppleTV.png"
+    },
+    {
+      "name": "AppleWeather",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AppleWeather.png"
+    },
+    {
+      "name": "Asspp",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Asspp.png"
+    },
+    {
+      "name": "AutoHome",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AutoHome.png"
+    },
+    {
+      "name": "AxWorkSchedule",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AxWorkSchedule.png"
+    },
+    {
+      "name": "Bahamut",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bahamut.png"
+    },
+    {
+      "name": "BaiCiZhan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BaiCiZhan.png"
+    },
+    {
+      "name": "Baidu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Baidu.png"
+    },
+    {
+      "name": "BaiduMap",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BaiduMap.png"
+    },
+    {
+      "name": "BaiduNetdisk",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BaiduNetdisk.png"
+    },
+    {
+      "name": "BaiduPhoto",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BaiduPhoto.png"
+    },
+    {
+      "name": "BaiduTranslate",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BaiduTranslate.png"
+    },
+    {
+      "name": "BaiduWenku",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BaiduWenku.png"
+    },
+    {
+      "name": "Baidu_input_method",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Baidu_input_method.png"
+    },
+    {
+      "name": "Bank",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bank.png"
+    },
+    {
+      "name": "Bcy",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bcy.png"
+    },
+    {
+      "name": "Beike",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Beike.png"
+    },
+    {
+      "name": "BestBuy",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BestBuy.png"
+    },
+    {
+      "name": "BestWall",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BestWall.png"
+    },
+    {
+      "name": "BiliComic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BiliComic.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bilibili.png"
+    },
+    {
+      "name": "Binance",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Binance.png"
+    },
+    {
+      "name": "Bing",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bing.png"
+    },
+    {
+      "name": "BitqiuPan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BitqiuPan.png"
+    },
+    {
+      "name": "Bixin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bixin.png"
+    },
+    {
+      "name": "Bluesky",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Bluesky.png"
+    },
+    {
+      "name": "BodianMusic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BodianMusic.png"
+    },
+    {
+      "name": "BoxJS",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/BoxJS.png"
+    },
+    {
+      "name": "ByteDance",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ByteDance.png"
+    },
+    {
+      "name": "ByteDanceAd",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ByteDanceAd.png"
+    },
+    {
+      "name": "CCLive",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CCLive.png"
+    },
+    {
+      "name": "CF_Bible",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CF_Bible.png"
+    },
+    {
+      "name": "CaiLianShe",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CaiLianShe.png"
+    },
+    {
+      "name": "Cainiao",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Cainiao.png"
+    },
+    {
+      "name": "CaixinMedia",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CaixinMedia.png"
+    },
+    {
+      "name": "Changba",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Changba.png"
+    },
+    {
+      "name": "ChaoXingStudy",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ChaoXingStudy.png"
+    },
+    {
+      "name": "ChatCam",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ChatCam.png"
+    },
+    {
+      "name": "Chelaile",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Chelaile.png"
+    },
+    {
+      "name": "ChengFenMiao",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ChengFenMiao.png"
+    },
+    {
+      "name": "ChinaMobileCloudDrive",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ChinaMobileCloudDrive.png"
+    },
+    {
+      "name": "ChinaTetlcom",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ChinaTetlcom.png"
+    },
+    {
+      "name": "Chuzhan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Chuzhan.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Claude.png"
+    },
+    {
+      "name": "ColorfulClouds",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ColorfulClouds.png"
+    },
+    {
+      "name": "CoolApk",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CoolApk.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Copilot.png"
+    },
+    {
+      "name": "CosmosPodcast",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CosmosPodcast.png"
+    },
+    {
+      "name": "CrazyRope",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CrazyRope.png"
+    },
+    {
+      "name": "Crunchyroll",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Crunchyroll.png"
+    },
+    {
+      "name": "Ctrip",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Ctrip.png"
+    },
+    {
+      "name": "Cubox",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Cubox.png"
+    },
+    {
+      "name": "DAZN",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DAZN.png"
+    },
+    {
+      "name": "DJ多多",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DjDuoDuo.png"
+    },
+    {
+      "name": "DMMTV",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DMMTV.png"
+    },
+    {
+      "name": "DNS防泄露",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Prevent_DNS_Leaks.png"
+    },
+    {
+      "name": "Daily",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Daily.png"
+    },
+    {
+      "name": "Damai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Damai.png"
+    },
+    {
+      "name": "Darkroom",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Darkroom.png"
+    },
+    {
+      "name": "Dayima",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Dayima.png"
+    },
+    {
+      "name": "DeepL",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DeepL.png"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DeepSeek.png"
+    },
+    {
+      "name": "DiDi",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DiDi.png"
+    },
+    {
+      "name": "DigitalHeartbeat",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DigitalHeartbeat.png"
+    },
+    {
+      "name": "DingTalk",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DingTalk.png"
+    },
+    {
+      "name": "DingdongMaicai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DingdongMaicai.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Disney%2B.png"
+    },
+    {
+      "name": "DisneyPlus",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DisneyPlus.png"
+    },
+    {
+      "name": "Dlabel",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Dlabel.png"
+    },
+    {
+      "name": "Documents",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Documents.png"
+    },
+    {
+      "name": "Douban",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Douban.png"
+    },
+    {
+      "name": "DoubanRead",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DoubanRead.png"
+    },
+    {
+      "name": "Doubao",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Doubao.png"
+    },
+    {
+      "name": "Douyin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Douyin.png"
+    },
+    {
+      "name": "Douyu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Douyu.png"
+    },
+    {
+      "name": "Drafts",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Drafts.png"
+    },
+    {
+      "name": "DragonRead",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DragonRead.png"
+    },
+    {
+      "name": "DuiTang",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DuiTang.png"
+    },
+    {
+      "name": "ECOVACS HOME",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/EcovacsHome.png"
+    },
+    {
+      "name": "ESPN",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ESPN.png"
+    },
+    {
+      "name": "EasyCharge",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/EasyCharge.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Emby.png"
+    },
+    {
+      "name": "EveryoneVideo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/EveryoneVideo.png"
+    },
+    {
+      "name": "F1TV",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/F1TV.png"
+    },
+    {
+      "name": "FC_Box",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FC_Box.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Facebook.png"
+    },
+    {
+      "name": "FeeyoVeryZhunLITE",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FeeyoVeryZhunLITE.png"
+    },
+    {
+      "name": "FenBi",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FenBi.png"
+    },
+    {
+      "name": "FerrisWheel",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FerrisWheel.png"
+    },
+    {
+      "name": "Filen",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Filen.png"
+    },
+    {
+      "name": "FinanceNews",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FinanceNews.png"
+    },
+    {
+      "name": "FollowRSS",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FollowRSS.png"
+    },
+    {
+      "name": "Foodie",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Foodie.png"
+    },
+    {
+      "name": "GAME",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GAME.png"
+    },
+    {
+      "name": "GLM",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GLM.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GitHub.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Gmail.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Google.png"
+    },
+    {
+      "name": "GoogleAI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GoogleAI.png"
+    },
+    {
+      "name": "GoogleDrive",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GoogleDrive.png"
+    },
+    {
+      "name": "GoogleMaps",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GoogleMaps.png"
+    },
+    {
+      "name": "GoogleNews",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GoogleNews.png"
+    },
+    {
+      "name": "GooglePhotos",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GooglePhotos.png"
+    },
+    {
+      "name": "GooglePlay",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GooglePlay.png"
+    },
+    {
+      "name": "GoogleVoice",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GoogleVoice.png"
+    },
+    {
+      "name": "GotoCharge",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/GotoCharge.png"
+    },
+    {
+      "name": "Grok",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Grok.png"
+    },
+    {
+      "name": "Grow",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Grow.png"
+    },
+    {
+      "name": "HMJC",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/HMJC.png"
+    },
+    {
+      "name": "HantingHotels",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/HantingHotels.png"
+    },
+    {
+      "name": "Happy:Days",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/HappyDays.png"
+    },
+    {
+      "name": "HeartideBrainWave",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/HeartideBrainWave.png"
+    },
+    {
+      "name": "Himalaya",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Himalaya.png"
+    },
+    {
+      "name": "Hypnotist",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Hypnotist.png"
+    },
+    {
+      "name": "Infuse",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Infuse.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Instagram.png"
+    },
+    {
+      "name": "Instapaper",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Instapaper.png"
+    },
+    {
+      "name": "JD",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JD.png"
+    },
+    {
+      "name": "JDJinRong",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JDJinRong.png"
+    },
+    {
+      "name": "JDWaimai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JDWaimai.png"
+    },
+    {
+      "name": "Jellyfin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Jellyfin.png"
+    },
+    {
+      "name": "JiaKaoBaoDian",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JiaKaoBaoDian.png"
+    },
+    {
+      "name": "JiaXiaoDrive",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JiaXiaoDrive.png"
+    },
+    {
+      "name": "Jin10Data",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Jin10Data.png"
+    },
+    {
+      "name": "JioHotstar",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JioHotstar.png"
+    },
+    {
+      "name": "KGRing",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KGRing.png"
+    },
+    {
+      "name": "KKBOX",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KKBOX.png"
+    },
+    {
+      "name": "KOOK",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KOOK.png"
+    },
+    {
+      "name": "KakaoTalk",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KakaoTalk.png"
+    },
+    {
+      "name": "Kantian",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Kantian.png"
+    },
+    {
+      "name": "KaraokeDAM",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KaraokeDAM.png"
+    },
+    {
+      "name": "Kimi",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Kimi.png"
+    },
+    {
+      "name": "KuGou",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KuGou.png"
+    },
+    {
+      "name": "KuGouYouth",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KuGouYouth.png"
+    },
+    {
+      "name": "KuaiDi100",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KuaiDi100.png"
+    },
+    {
+      "name": "KuaiKanComic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KuaiKanComic.png"
+    },
+    {
+      "name": "KuroBBS",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KuroBBS.png"
+    },
+    {
+      "name": "Kuwo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Kuwo.png"
+    },
+    {
+      "name": "Kwai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Kwai.png"
+    },
+    {
+      "name": "KwaiVideoeditor",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KwaiVideoeditor.png"
+    },
+    {
+      "name": "LINE",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LINE.png"
+    },
+    {
+      "name": "LOL_Bible",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LOL_Bible.png"
+    },
+    {
+      "name": "LZMH",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LZMH.png"
+    },
+    {
+      "name": "Lark",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Lark.png"
+    },
+    {
+      "name": "LazyAudio",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LazyAudio.png"
+    },
+    {
+      "name": "Lemino",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Lemino.png"
+    },
+    {
+      "name": "LiTV",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LiTV.png"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LinkedIn.png"
+    },
+    {
+      "name": "LiveLab",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LiveLab.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Loon.png"
+    },
+    {
+      "name": "LuckinCoffee",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/LuckinCoffee.png"
+    },
+    {
+      "name": "MKZ",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MKZ.png"
+    },
+    {
+      "name": "MOMO",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MOMO.png"
+    },
+    {
+      "name": "MaFengWo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MaFengWo.png"
+    },
+    {
+      "name": "MaiMai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MaiMai.png"
+    },
+    {
+      "name": "MangoTV",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MangoTV.png"
+    },
+    {
+      "name": "MeiRiSaiChe",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MeiRiSaiChe.png"
+    },
+    {
+      "name": "MeiShiJie",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MeiShiJie.png"
+    },
+    {
+      "name": "MeiTu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MeiTu.png"
+    },
+    {
+      "name": "MeiTuanItakeaway",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MeiTuanItakeaway.png"
+    },
+    {
+      "name": "MeituMYXJ",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MeituMYXJ.png"
+    },
+    {
+      "name": "Meituan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Meituan.png"
+    },
+    {
+      "name": "MeituanFoodDelivery",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MeituanFoodDelivery.png"
+    },
+    {
+      "name": "Meizhixiuxing",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Meizhixiuxing.png"
+    },
+    {
+      "name": "Messenger",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Messenger.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Meta.png"
+    },
+    {
+      "name": "MiHome",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MiHome.png"
+    },
+    {
+      "name": "MiaoRead",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MiaoRead.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Microsoft.png"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MicrosoftCopilot.png"
+    },
+    {
+      "name": "Migu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Migu.png"
+    },
+    {
+      "name": "MiniMax",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MiniMax.png"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MistralAI.png"
+    },
+    {
+      "name": "MoeGirlWiki",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MoeGirlWiki.png"
+    },
+    {
+      "name": "MotorFans",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MotorFans.png"
+    },
+    {
+      "name": "MrHema",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MrHema.png"
+    },
+    {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Muse.png"
+    },
+    {
+      "name": "MusicJapan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MusicJapan.png"
+    },
+    {
+      "name": "Musixmatch",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Musixmatch.png"
+    },
+    {
+      "name": "MyFriday",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MyFriday.png"
+    },
+    {
+      "name": "MyVideo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MyVideo.png"
+    },
+    {
+      "name": "NBA",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NBA.png"
+    },
+    {
+      "name": "NBC",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NBC.png"
+    },
+    {
+      "name": "NHK",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NHK.png"
+    },
+    {
+      "name": "NarwelRobots",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NarwelRobots.png"
+    },
+    {
+      "name": "NetEase",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NetEase.png"
+    },
+    {
+      "name": "NetEaseCloudMusic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NetEaseCloudMusic.png"
+    },
+    {
+      "name": "NetEaseGodlike",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NetEaseGodlike.png"
+    },
+    {
+      "name": "NeteaseNews",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NeteaseNews.png"
+    },
+    {
+      "name": "Nicegram",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Nicegram.png"
+    },
+    {
+      "name": "Niconico",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Niconico.png"
+    },
+    {
+      "name": "Nike",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Nike.png"
+    },
+    {
+      "name": "Nintendo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Nintendo.png"
+    },
+    {
+      "name": "Node_detection_tool",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Node_detection_tool.png"
+    },
+    {
+      "name": "Notability",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Notability.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Notion.png"
+    },
+    {
+      "name": "NowE",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/NowE.png"
+    },
+    {
+      "name": "OKOK",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OKOK.png"
+    },
+    {
+      "name": "OKX",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OKX.png"
+    },
+    {
+      "name": "OnTheWay",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OnTheWay.png"
+    },
+    {
+      "name": "OneClickCutout",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OneClickCutout.png"
+    },
+    {
+      "name": "OneKey",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OneKey.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OpenAI.png"
+    },
+    {
+      "name": "OraySunlogin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/OraySunlogin.png"
+    },
+    {
+      "name": "Outlook",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Outlook.png"
+    },
+    {
+      "name": "PDF_Expert",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PDF_Expert.png"
+    },
+    {
+      "name": "PICC_Insurance",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PICC_Insurance.png"
+    },
+    {
+      "name": "Paramount+",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Paramount%2B.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PayPal.png"
+    },
+    {
+      "name": "PhoenixVideo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PhoenixVideo.png"
+    },
+    {
+      "name": "PiPiXia",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PiPiXia.png"
+    },
+    {
+      "name": "Picsart",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Picsart.png"
+    },
+    {
+      "name": "PikPak",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PikPak.png"
+    },
+    {
+      "name": "PinDuoDuo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PinDuoDuo.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Pinterest.png"
+    },
+    {
+      "name": "PlayStation",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PlayStation.png"
+    },
+    {
+      "name": "Proton Drive",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ProtonDrive.png"
+    },
+    {
+      "name": "Proton Mail",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ProtonMail.png"
+    },
+    {
+      "name": "Proton Pass",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ProtonPass.png"
+    },
+    {
+      "name": "Proton VPN",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ProtonVPN.png"
+    },
+    {
+      "name": "PuPuMall",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/PuPuMall.png"
+    },
+    {
+      "name": "QQ",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QQ.png"
+    },
+    {
+      "name": "QQKSong",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QQKSong.png"
+    },
+    {
+      "name": "QQMail",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QQMail.png"
+    },
+    {
+      "name": "QQMusic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QQMusic.png"
+    },
+    {
+      "name": "QiDian",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QiDian.png"
+    },
+    {
+      "name": "QtingFM",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/QtingFM.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Reddit.png"
+    },
+    {
+      "name": "ReelShort",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ReelShort.png"
+    },
+    {
+      "name": "RevenueCat",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/RevenueCat.png"
+    },
+    {
+      "name": "RiskBird",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/RiskBird.png"
+    },
+    {
+      "name": "RoboTaxi",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/RoboTaxi.png"
+    },
+    {
+      "name": "Roborock",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Roborock.png"
+    },
+    {
+      "name": "Rockstar",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Rockstar.png"
+    },
+    {
+      "name": "RockstarGames",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/RockstarGames.png"
+    },
+    {
+      "name": "SINA",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SINA.png"
+    },
+    {
+      "name": "SONY",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SONY.png"
+    },
+    {
+      "name": "SZMetro",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SZMetro.png"
+    },
+    {
+      "name": "Scanner Pro",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Scanner_Pro.png"
+    },
+    {
+      "name": "Script-Hub",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Script-Hub.png"
+    },
+    {
+      "name": "SeasunJX3",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SeasunJX3.png"
+    },
+    {
+      "name": "SevenCat",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SevenCat.png"
+    },
+    {
+      "name": "ShandongSchool",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ShandongSchool.png"
+    },
+    {
+      "name": "ShopKeeperAdmin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ShopKeeperAdmin.png"
+    },
+    {
+      "name": "ShouYinTongMerchant",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ShouYinTongMerchant.png"
+    },
+    {
+      "name": "ShoujiDesk",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ShoujiDesk.png"
+    },
+    {
+      "name": "ShuQiCenterReader",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ShuQiCenterReader.png"
+    },
+    {
+      "name": "Signal",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Signal.png"
+    },
+    {
+      "name": "SinaStock",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SinaStock.png"
+    },
+    {
+      "name": "SiriAI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SiriAI.png"
+    },
+    {
+      "name": "SkyworthDigitalPicamera",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SkyworthDigitalPicamera.png"
+    },
+    {
+      "name": "SmartLife",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SmartLife.png"
+    },
+    {
+      "name": "SnailSleep",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SnailSleep.png"
+    },
+    {
+      "name": "Snapchat",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Snapchat.png"
+    },
+    {
+      "name": "Snowball",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Snowball.png"
+    },
+    {
+      "name": "SodaMusic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SodaMusic.png"
+    },
+    {
+      "name": "Sofascore",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Sofascore.png"
+    },
+    {
+      "name": "SouguMyBus",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SouguMyBus.png"
+    },
+    {
+      "name": "Soul",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Soul.png"
+    },
+    {
+      "name": "SoundCloud",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SoundCloud.png"
+    },
+    {
+      "name": "SpaceXAI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SpaceXAI.png"
+    },
+    {
+      "name": "Spark",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Spark.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Spotify.png"
+    },
+    {
+      "name": "Stay",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Stay.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Steam.png"
+    },
+    {
+      "name": "SuZhouCitizenCard",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SuZhouCitizenCard.png"
+    },
+    {
+      "name": "Sub-Store",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Sub-Store.png"
+    },
+    {
+      "name": "Switch",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Switch.png"
+    },
+    {
+      "name": "TCLnScreen",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TCLnScreen.png"
+    },
+    {
+      "name": "TIDAL",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TIDAL.png"
+    },
+    {
+      "name": "TV_Assistant",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TV_Assistant.png"
+    },
+    {
+      "name": "TVer",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TVer.png"
+    },
+    {
+      "name": "TXDocs",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TXDocs.png"
+    },
+    {
+      "name": "Talkatone",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Talkatone.png"
+    },
+    {
+      "name": "Taobao",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Taobao.png"
+    },
+    {
+      "name": "TaobaoTravel",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TaobaoTravel.png"
+    },
+    {
+      "name": "Taopiaopiao",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Taopiaopiao.png"
+    },
+    {
+      "name": "TapTap",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TapTap.png"
+    },
+    {
+      "name": "Taqu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Taqu.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Telegram.png"
+    },
+    {
+      "name": "TencentAd",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TencentAd.png"
+    },
+    {
+      "name": "TencentCloud",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TencentCloud.png"
+    },
+    {
+      "name": "TencentComic",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TencentComic.png"
+    },
+    {
+      "name": "TencentVideo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TencentVideo.png"
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TeraBox.png"
+    },
+    {
+      "name": "TestFlight",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TestFlight.png"
+    },
+    {
+      "name": "Threads",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Threads.png"
+    },
+    {
+      "name": "Tieba",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Tieba.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TikTok.png"
+    },
+    {
+      "name": "TongYi",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TongYi.png"
+    },
+    {
+      "name": "TuGuaiShou",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TuGuaiShou.png"
+    },
+    {
+      "name": "TubeMax",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TubeMax.png"
+    },
+    {
+      "name": "Tubi",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Tubi.png"
+    },
+    {
+      "name": "Tumblr",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Tumblr.png"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Twitch.png"
+    },
+    {
+      "name": "UNEXT",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/UNEXT.png"
+    },
+    {
+      "name": "Uki",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Uki.png"
+    },
+    {
+      "name": "Umetrip",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Umetrip.png"
+    },
+    {
+      "name": "UnionPay",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/UnionPay.png"
+    },
+    {
+      "name": "UnnooQuan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/UnnooQuan.png"
+    },
+    {
+      "name": "UpNote",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/UpNote.png"
+    },
+    {
+      "name": "ValorantBible",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ValorantBible.png"
+    },
+    {
+      "name": "VideoGo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/VideoGo.png"
+    },
+    {
+      "name": "VideoMarket",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/VideoMarket.png"
+    },
+    {
+      "name": "Vimeo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Vimeo.png"
+    },
+    {
+      "name": "Viu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Viu.png"
+    },
+    {
+      "name": "WOWOW",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WOWOW.png"
+    },
+    {
+      "name": "WPForum",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WPForum.png"
+    },
+    {
+      "name": "WPS",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WPS.png"
+    },
+    {
+      "name": "WPS_Documents",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WPS_Documents.png"
+    },
+    {
+      "name": "Wacai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Wacai.png"
+    },
+    {
+      "name": "WakeUp课程表",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WakeupSchedule.png"
+    },
+    {
+      "name": "Wallpaper",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Wallpaper.png"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Walmart.png"
+    },
+    {
+      "name": "WeChat",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WeChat.png"
+    },
+    {
+      "name": "WeatherChina",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WeatherChina.png"
+    },
+    {
+      "name": "Weibo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Weibo.png"
+    },
+    {
+      "name": "Weibo_intl",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Weibo_intl.png"
+    },
+    {
+      "name": "Weidian",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Weidian.png"
+    },
+    {
+      "name": "Weimai",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Weimai.png"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WhatsApp.png"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Wikipedia.png"
+    },
+    {
+      "name": "WindInfo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WindInfo.png"
+    },
+    {
+      "name": "WukongBrowser",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WukongBrowser.png"
+    },
+    {
+      "name": "WutaCamera",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/WutaCamera.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/X.png"
+    },
+    {
+      "name": "XFuse",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/XFuse.png"
+    },
+    {
+      "name": "XiaoCan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/XiaoCan.png"
+    },
+    {
+      "name": "XiaobaiPrint",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/XiaobaiPrint.png"
+    },
+    {
+      "name": "XiaojukejiCharge",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/XiaojukejiCharge.png"
+    },
+    {
+      "name": "XiaomiSpeaker",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/XiaomiSpeaker.png"
+    },
+    {
+      "name": "Xiaoyuzhou",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Xiaoyuzhou.png"
+    },
+    {
+      "name": "Xmind",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Xmind.png"
+    },
+    {
+      "name": "XunLei",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/XunLei.png"
+    },
+    {
+      "name": "YY",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YY_Voice.png"
+    },
+    {
+      "name": "YYVoiceTool",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YYVoiceTool.png"
+    },
+    {
+      "name": "YangShiPin",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YangShiPin.png"
+    },
+    {
+      "name": "Yitian",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Yitian.png"
+    },
+    {
+      "name": "YouKu_Video",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YouKu_Video.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YouTube.png"
+    },
+    {
+      "name": "YoudaoNote",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YoudaoNote.png"
+    },
+    {
+      "name": "YoudaoTrans",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YoudaoTrans.png"
+    },
+    {
+      "name": "Youku",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Youku.png"
+    },
+    {
+      "name": "YueDanBa",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/YueDanBa.png"
+    },
+    {
+      "name": "Zhibo8",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Zhibo8.png"
+    },
+    {
+      "name": "Zhihu",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Zhihu.png"
+    },
+    {
+      "name": "ZhuanZhuan",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ZhuanZhuan.png"
+    },
+    {
+      "name": "ZongHeng",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ZongHeng.png"
+    },
+    {
+      "name": "Zoom",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/Zoom.png"
+    },
+    {
+      "name": "ZuiYou",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/ZuiYou.png"
+    },
+    {
+      "name": "dAnimeStore",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/dAnimeStore.png"
+    },
+    {
+      "name": "eleme",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/eleme.png"
+    },
+    {
+      "name": "friDayVideo",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/friDayVideo.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/iCloud.png"
+    },
+    {
+      "name": "iCloudPrivateRelay",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/iCloudPrivateRelay.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/iQIYI.png"
+    },
+    {
+      "name": "iReader",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/iReader.png"
+    },
+    {
+      "name": "iReaderCityWeather",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/iReaderCityWeather.png"
+    },
+    {
+      "name": "iReaderDejian",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/iReaderDejian.png"
+    },
+    {
+      "name": "marki",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/marki.png"
+    },
+    {
+      "name": "pixiv",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/pixiv.png"
+    },
+    {
+      "name": "rednote",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/rednote.png"
+    },
+    {
+      "name": "smzdm",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/smzdm.png"
+    },
+    {
+      "name": "xAI",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/xAI.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/AU.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CA.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/CN.png"
+    },
+    {
+      "name": "China",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/China.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/DE.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/FR.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/HK.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/KR.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/MO.png"
+    },
+    {
+      "name": "RU",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/RU.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/SG.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TH.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TR.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/TW.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/UK.png"
+    },
+    {
+      "name": "US",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/US.png"
+    },
+    {
+      "name": "VN",
+      "url": "https://raw.githubusercontent.com/wayref/Egern-Icons/main/Color/VN.png"
+    }
+  ]
+}
